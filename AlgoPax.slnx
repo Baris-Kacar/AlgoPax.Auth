@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/AlgoPax.Auth/">
+    <Project Path="AlgoPax.Auth/dotnet/AlgoPax.Auth.Api/AlgoPax.Auth.Api.csproj" Id="dd06b110-c00a-4971-bc1e-c6a357faa30e" />
+    <Project Path="AlgoPax.Auth/dotnet/AlgoPax.Auth.Application/AlgoPax.Auth.Application.csproj" Id="3ad0fffd-6f36-4672-9190-98e2f4af379e" />
+    <Project Path="AlgoPax.Auth/dotnet/AlgoPax.Auth.Domain/AlgoPax.Auth.Domain.csproj" Id="a842fecf-e621-4098-865f-3a2c465b5d17" />
+    <Project Path="AlgoPax.Auth/dotnet/AlgoPax.Auth.Infrastructure/AlgoPax.Auth.Infrastructure.csproj" Id="f9a7aa07-a602-4923-86c1-3381856cbfcd" />
+  </Folder>
+  <Folder Name="/Shared/">
+    <Project Path="Shared.Kernel/Shared.Kernel.csproj" />
+  </Folder>
+  <Folder Name="/Solution.Items/">
+    <File Path=".filenesting.json" />
+    <File Path=".gitignore" />
+    <File Path="Directory.Packages.props" />
+    <File Path="global.prop" />
+  </Folder>
+</Solution>
