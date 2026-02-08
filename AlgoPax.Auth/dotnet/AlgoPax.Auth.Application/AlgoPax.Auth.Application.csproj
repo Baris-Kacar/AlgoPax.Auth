@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AlgoPax.Auth.Domain\AlgoPax.Auth.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Abstractions\" />
+    <Folder Include="CommandHandlers\Queries\" />
+    <Folder Include="CommandHandlers\Register\" />
+    <Folder Include="DTOs\Authorize\Input\" />
+    <Folder Include="DTOs\Callback\" />
+    <Folder Include="DTOs\Login\Input\" />
+    <Folder Include="DTOs\Logout\Input\" />
+    <Folder Include="DTOs\Register\Input\" />
+  </ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.AspNetCore.Http" />
+	</ItemGroup>
+	
+</Project>
